@@ -54,11 +54,17 @@ public protocol SemanticColors {
     var textInputClearButtonTint: UIColor { get set }
     var infoMessageWarningBackground: UIColor { get set }
     var cardTitleText: UIColor { get set }
+    var alternativeCardTitleText: UIColor { get set }
 }
 
 public extension SemanticColors {
     var cardTitleText: UIColor {
         get { UIColor(dark: Primary.white, light: Primary.black) }
+        set {} // swiftlint:disable:this unused_setter_value
+    }
+    
+    var alternativeCardTitleText: UIColor {
+        get { UIColor(dark: Primary.white, light: Primary.blue) }
         set {} // swiftlint:disable:this unused_setter_value
     }
 
