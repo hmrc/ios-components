@@ -58,7 +58,7 @@ extension Components.Organisms {
             let title = NSMutableAttributedString.styled(style: .H5, string: model.title)
             title.addAttribute(
                 .foregroundColor,
-                value: UIColor.Semantic.alternativeCardTitleText,
+                value: UIColor.Semantic.cardTitleText,
                 range: NSRange(location: 0, length: title.length)
             )
             titleLabel.attributedText = title
