@@ -70,5 +70,6 @@ extension UIColor {
         public static var textInputClearButtonTint = semanticColors.textInputClearButtonTint
         public static var infoMessageWarningBackground = semanticColors.infoMessageWarningBackground
         public static var cardTitleText = semanticColors.cardTitleText
+        public static var alternativeCardTitleText = semanticColors.alternativeCardTitleText
     }
 }
