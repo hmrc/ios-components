@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+
+## [7.5.3] - 2026-12-02Z
 -Fix for card titles text
 -Fix for secondary CTA buttons, links and tiles tap colour
 
